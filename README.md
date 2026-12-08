@@ -4,8 +4,9 @@ This project hosts a simple static GitHub Pages page for the Pluto privacy polic
 
 ## Files
 
-- `index.html` - the published page
-- `styles.css` - page styling
+- `index.html` - the published Pluto page
+- `funnydroid/index.html` - the FunnyDroid privacy policy
+- `styles.css` - shared page styling
 
 ## Publish on GitHub Pages
 

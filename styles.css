@@ -90,6 +90,31 @@ a:focus {
   text-decoration: underline;
 }
 
+.effective-date {
+  margin: 0.25rem 0 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.policy-footer {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.policy-footer p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+code {
+  padding: 0.1rem 0.35rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--bg);
+  font-size: 0.9em;
+}
+
 @media (max-width: 600px) {
   .container {
     margin-top: 1rem;
