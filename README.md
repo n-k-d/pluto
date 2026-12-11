@@ -7,6 +7,7 @@ This project hosts a simple static GitHub Pages page for the Pluto privacy polic
 - `index.html` - the published Pluto page
 - `funnydroid/index.html` - the FunnyDroid privacy policy
 - `funnydroid/licences/index.html` - FunnyDroid third-party notices
+- `funnydroid/delete-account/index.html` - account deletion request page
 - `styles.css` - shared page styling
 
 ## Publish on GitHub Pages
